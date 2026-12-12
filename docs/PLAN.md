@@ -5,6 +5,24 @@ device/account identifiers have been replaced with placeholders.
 
 ## Current handoff - 2026-12-12
 
+### Newark Home 3D · Manual controls in Live
+
+- Rooms now offers user-operated lighting, TV, shade and garage door controls.
+  Replay, offline views and the original pilot remain read-only. Unavailable
+  devices cannot receive commands. AI Actions stayed off. No rule changes.
+- Check physical responses during normal use with someone present. Compare
+  the selected target, actual outcome and Replay before marking it verified.
+  Review unavailable lights and possible duplicate mappings first. Continue
+  the lamp reliability review. Never use Replay to trigger a device.
+- Signed-in browser checks covered all four control types. Commands were
+  tested with simulated devices only, including door confirmation, changed
+  readings, cancellation and loss of connection. No physical test or restart.
+- Three versioned assets matched on readback. Only the Rooms module changed.
+  The private manual controls folder holds code, tests, backups and rollback.
+  Keep the household configuration, mappings and models out of GitHub.
+
+## Earlier deployments - 2026-12-12
+
 ### Newark Home 3D · Two-floor room browser
 
 - The read-only Rooms view is live alongside the original room pilot. Select
