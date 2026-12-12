@@ -5,6 +5,18 @@ device/account identifiers have been replaced with placeholders.
 
 ## Current handoff - 2026-12-12
 
+### Newark Home 3D · Wired lighting follow-up
+
+- The owner replaced the hub cable. The hub missed 18 of 85 pings while
+  the switch and Home Assistant answered every ping. The switch recorded
+  two more link drops. Two dimmers answered device reads. The third timed
+  out twice and the retry overlapped an outage. One light later reported
+  on and off. Physical output remains unverified.
+- The owner deferred the port swap. After the move, compare link counters,
+  repeat hub and device checks and compare normal light use with Replay.
+  The agent sent no light commands and made no switch or automation changes.
+  See the private lighting recovery record for evidence and test details.
+
 ### Newark Home 3D · Lighting availability review
 
 - Next, verify the intermittent wired link and the dimmer connection, then
