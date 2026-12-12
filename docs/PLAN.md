@@ -3,7 +3,33 @@
 Sanitized export of the project's running log. Internal IPs, the Apple ID, and
 device/account identifiers have been replaced with placeholders.
 
-## Current handoff - 2026-09-13
+## Current handoff - 2026-12-12
+
+### Newark Home 3D · Read-only room pilot
+
+- A new room view is live alongside the four existing views. It combines two
+  rendered angles and a rotatable model with light levels, occupancy, motion,
+  media and Home Context. The viewer sends no device commands. Automation
+  rules, scene settings and action permissions are unchanged.
+- Verified the dashboard backup and readback, original views, deployed assets,
+  desktop and phone layouts, and interactive Replay in a signed-in browser at
+  one, six and 24 hours. Local tests also covered interrupted history, missing
+  brightness, offline state and fallback without WebGL. No restart was needed.
+- A separate Recorder check matched the 24-hour lamp review. Availability gaps
+  are recurring. A recovery does not establish a switch event. A long motion
+  signal does not establish a new entry. Keep conflicting media power reports
+  visible and classify unverified placements only at room level.
+- Next, compare a natural entry, a sustained occupied period and a clear exit
+  with Replay and a household observation. Check the lamp against peer lights
+  across the same window. Confirm the physical lamp and sensor locations and
+  compare panel power with both sources during a normal TV session. Leave any
+  gap or disagreement unresolved until corroborated. A controlled lamp test
+  cannot validate the complete overnight motion rule.
+- This is a visualization milestone only. Keep the existing action gates and
+  review criteria. The private deployment notes, rollback, browser tests, model,
+  configuration and household history stay with the local Home 3D project.
+
+## Previous handoff - 2026-09-13
 
 - September 14 bedroom handoff: desired capability is a bedroom relaxing scene
   while quietly following computer work. The eventual goal is recognizing that
