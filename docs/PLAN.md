@@ -5,6 +5,22 @@ device/account identifiers have been replaced with placeholders.
 
 ## Current handoff - 2026-12-12
 
+### Newark Home 3D · Lighting availability review
+
+- Next, verify the intermittent wired link and the dimmer connection, then
+  confirm power or replacement for three missing lights. Check sustained
+  reporting and physical response in normal use against Replay. A cached
+  off state does not establish connectivity.
+- Three lights resumed reporting after reconnecting their shared hub.
+  Further link drops prevent closing the issue. A fourth light rejoined
+  intermittently. One obsolete mapping was removed from Rooms, retaining
+  the verified local control. No entity deletion or automation changes.
+- Backed up the dashboard and module reference. Deployed the revised
+  Rooms module and verified its assets and the signed-in light panel.
+  Tests covered 21 rooms, 30 controls and 18 simulated commands. No light
+  power commands or Home Assistant restart. AI Actions stayed off.
+  Keep detailed diagnostics, backups and rollback in the private project.
+
 ### Newark Home 3D · Manual controls in Live
 
 - Rooms now offers user-operated lighting, TV, shade and garage door controls.
