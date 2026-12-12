@@ -5,6 +5,21 @@ device/account identifiers have been replaced with placeholders.
 
 ## Current handoff - 2026-12-12
 
+### Newark Home 3D · Z-Wave dimmer migration
+
+- The owner ordered eight Zooz ZEN72 800LR dimmers. No installation,
+  inclusion or cutover has been verified. Keep the existing integration
+  available to the remaining devices.
+- Next, have an electrician verify each lighting load and control location.
+  Exclude motor loads. Start with one suitable circuit and pair it with the
+  existing Z-Wave adapter. Confirm the correct physical fixture, wall and
+  dashboard controls, group membership, normal automation behavior and
+  Replay before migrating another circuit.
+- Read-only review found 21 automations with direct references, four more
+  through groups and 15 dashboards with direct references. Check bundled
+  room controls separately. See the private ZEN72 checklist and dependency
+  list. No live settings, rules or device states were changed by this review.
+
 ### Newark Home 3D · Wired lighting follow-up
 
 - The owner replaced the hub cable. The hub missed 18 of 85 pings while
