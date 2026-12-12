@@ -5,6 +5,24 @@ device/account identifiers have been replaced with placeholders.
 
 ## Current handoff - 2026-12-12
 
+### Newark Home 3D · Two-floor room browser
+
+- The read-only Rooms view is live alongside the original room pilot. Select
+  a floor and a room, rotate the model or choose the rendered interior. Replay
+  keeps the selected time while moving between rooms and hides live badges.
+- Verified all 21 views in signed-in Chrome. Nineteen have room readings, two
+  have model coverage only. Confirmed a shared Replay timestamp across floors
+  and the original five views after deployment. The screenshot engine used
+  the interior fallback. Local browser tests covered missing history, offline
+  behavior, mobile layout and rapid navigation. No restart or rule changes.
+- Next, verify unmapped spaces, ambiguous light and equipment associations,
+  and unavailable readings against physical observations. Continue the lamp
+  reliability review below. Keep house-level activity separate from room-level
+  evidence. Preserve all existing action and review gates.
+- The private Rooms directory holds the source, tests, checksums, pre-change
+  dashboard and rollback instructions. Model files, mappings, raw observations
+  and private configuration stay out of this repository.
+
 ### Newark Home 3D · Read-only room pilot
 
 - A new room view is live alongside the four existing views. It combines two
